@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Tracker - Створення Акаунта</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Bug Tracker</h1>
+            <div class="admin-info">
+                <span>Адміністратор: Станіслав Бойко</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="form-container">
+                <h2>Створення Акаунта Користувача</h2>
+                <form id="createAccountForm" class="account-form">
+                    <div class="form-group">
+                        <label for="username">Ім'я користувача:</label>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            name="username" 
+                            class="form-input"
+                            placeholder="Введіть ім'я користувача"
+                        >
+                        <div class="tooltip" id="usernameTooltip"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Пароль:</label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            class="form-input"
+                            placeholder="Введіть пароль"
+                        >
+                        <div class="tooltip" id="passwordTooltip"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Підтвердити пароль:</label>
+                        <input 
+                            type="password" 
+                            id="confirmPassword" 
+                            name="confirmPassword" 
+                            class="form-input"
+                            placeholder="Підтвердіть пароль"
+                        >
+                        <div class="tooltip" id="confirmPasswordTooltip"></div>
+                    </div>
+
+                    <button type="submit" class="create-account-btn">Створити Акаунт</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal for alerts -->
+    <div id="alertModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <div class="modal-icon" id="modalIcon"></div>
+                <p id="modalMessage"></p>
+            </div>
+            <button id="modalOkBtn" class="modal-btn">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
